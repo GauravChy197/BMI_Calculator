@@ -3,8 +3,8 @@ function calculateBmi() {
     let div = document.querySelector(".card");
     let weight = Number(document.getElementById("Weight").value);
     let height = Number(document.getElementById("height").value);
-    if (weight === 0 || height === 0) {
-        alert("Enter the Weight and height")
+    if (weight <= 0 || height <= 0 || isNaN(weight) || isNaN(height)) {
+        alert("Please enter valid positive numbers");
         return;
     }
     let p = document.getElementById("result")
